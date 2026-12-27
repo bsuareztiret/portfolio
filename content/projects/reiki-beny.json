@@ -1,0 +1,60 @@
+
+{
+  "title": "Reiki Beny",
+  "category": "Wellness & movement",
+  "role": "Design + développement",
+  "website": "https://www.reikibeny.be/",
+  "introduction": "Deux approches complémentaires pour prendre soin de soi, retrouver son équilibre et avancer à son rythme.",
+  "modules": [
+    {
+      "type": "hero",
+      "image": "/images/reiki/hero-massage.jpeg",
+      "alt": "Ambiance de massage Reiki",
+      "layout": "wide"
+    },
+    {
+      "type": "text",
+      "eyebrow": "LE PROJET",
+      "title": "Deux approches. Un même équilibre.",
+      "text": "Reiki Beny est un projet personnel qui rassemble deux activités autour d'une même envie : accompagner chacun vers un meilleur équilibre, à son propre rythme."
+    },
+    {
+      "type": "imageText",
+      "image": "/images/reiki/BENY-067.jpg",
+      "alt": "Moment de détente et de massage",
+      "title": "Détente & harmonie",
+      "text": "Un espace pour ralentir, relâcher les tensions et s'accorder un moment à soi. L'univers visuel devait évoquer la douceur et la sérénité.",
+      "imagePosition": "left"
+    },
+    {
+      "type": "imageText",
+      "image": "/images/reiki/CAM00177.jpg",
+      "alt": "Séance de coaching sportif",
+      "title": "Mouvement & vitalité",
+      "text": "Bouger, retrouver de l'énergie et progresser à son rythme. Une dimension plus dynamique, mais toujours centrée sur l'accompagnement individuel.",
+      "imagePosition": "right"
+    },
+    {
+      "type": "quote",
+      "text": "Prendre soin de soi, c'est aussi apprendre à écouter son propre rythme."
+    },
+    {
+      "type": "text",
+      "eyebrow": "L'APPROCHE",
+      "title": "Deux univers, une même attention.",
+      "text": "L'idée n'était pas de séparer deux activités, mais de montrer qu'elles peuvent se compléter. Parfois ralentir, parfois bouger, parfois simplement prendre le temps de s'écouter."
+    },
+    {
+      "type": "hero",
+      "image": "/images/reiki/reikibeny-capture.png",
+      "alt": "Aperçu du site Reiki Beny",
+      "layout": "wide"
+    },
+    {
+      "type": "text",
+      "eyebrow": "LA RÉALISATION",
+      "title": "Une expérience cohérente.",
+      "text": "J'ai imaginé et développé le site pour faire cohabiter ces deux univers dans une expérience cohérente, de l'organisation des contenus à la navigation et à l'adaptation aux différents écrans."
+    }
+  ]
+}

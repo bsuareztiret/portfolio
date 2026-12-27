@@ -1,0 +1,39 @@
+
+[
+  {
+    "slug": "internet-libre",
+    "date": "27 décembre 2026",
+    "category": "Digital culture",
+    "title": "Who owns the Internet?",
+    "excerpt": "Une lecture, une question et l'envie de comprendre ce qui se passe derrière nos écrans.",
+    "content": [
+      "J'ai récemment lu 'Internet Libre ou Minitel 2.0 ?' de Benjamin Bayart. Un texte qui m'a donné envie de regarder autrement les services que j'utilise tous les jours.",
+      "Nous avons pris l'habitude de confier nos données, nos échanges et parfois même nos outils à de grandes plateformes. Mais qu'est-ce que cela implique réellement ? Et surtout, quelles alternatives avons-nous ?",
+      "Je n'ai pas encore les réponses. J'aimerais commencer par comprendre comment fonctionne un serveur, installer Linux sur un Raspberry Pi et expérimenter avec mes propres services."
+    ]
+  },
+  {
+    "slug": "the-value-of-an-original",
+    "date": "11 décembre 2021",
+    "category": "Art & ideas",
+    "title": "Have it? Use it.",
+    "excerpt": "Une peinture démontée, quelques morceaux de bois et une autre manière de penser l'œuvre.",
+    "content": [
+      "À l'époque de mes études en arts plastiques, j'avais imaginé vendre certaines de mes peintures démontées.",
+      "Je conservais les toiles, les châssis et même les éléments qui avaient servi à leur fabrication. L'idée était de proposer une œuvre sous la forme d'un ensemble à reconstruire chez soi.",
+      "Parfois on a besoin d'un prétexte pour faire certaines choses. Leur donné une nouvelle visibilité et les remercier pour ce qu'elles m'ont apporté sera mon prétexte."
+    ]
+  },
+  {
+    "slug": "invest-in-beny",
+    "date": "25 décembre 2021",
+    "category": "Art & speculation",
+    "title": "Invest in Beny™",
+    "excerpt": "Je ne suis pas encore célèbre. Mais rien ne vous empêche de prendre de l'avance.",
+    "content": [
+      "À une époque où je m'intéressais au monde de la spéculation boursière, j'avais imaginé un concept un peu absurde : proposer aux gens de parier sur ma future célébrité.",
+      "Achetez maintenant, quand je serai connu, la valeur aura peut-être explosé. Une sorte de spéculation artistique, avec beaucoup trop de confiance en soi et absolument aucune garantie de rendement."
+    ]
+  }
+
+]

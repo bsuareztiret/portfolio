@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "breathing-session",
+    "title": "Breathing Session",
+    "description": "Une expérience interactive autour du souffle, du rythme et de la respiration.",
+    "category": "Creative development",
+    "status": "in-progress",
+    "featured": true,
+    "date": "Décembre 2026",
+    "updatedAt": "Dernière exploration : animation et rythme respiratoire.",
+    "note": "Je voulais créer un petit outil que je pourrais utiliser moi-même. Quelque chose de simple, calme et agréable, sans devoir ouvrir une application compliquée.",
+    "technologies": ["React", "TypeScript", "CSS", "JSON"]
+  },
+  {
+    "slug": "home-server",
+    "title": "A little server of my own",
+    "description": "Explorer l'auto-hébergement et comprendre ce qui se cache derrière les services que nous utilisons au quotidien.",
+    "category": "Hardware · Self-hosting",
+    "status": "idea",
+    "featured": false,
+    "note": "Un Raspberry Pi, une carte microSD et beaucoup de choses à découvrir. L'envie de reprendre un peu de contrôle sur ses outils numériques.",
+    "technologies": ["Raspberry Pi", "Linux", "Networking"]
+  },
+  {
+    "slug": "the-painting-is-in-the-package",
+    "title": "The painting is in the package",
+    "description": "Des peintures démontées, leurs matériaux conservés et une proposition : permettre à chacun de reconstruire l'œuvre chez soi.",
+    "category": "Art · Concept",
+    "status": "idea",
+    "featured": false,
+    "note": "Et si une œuvre pouvait être vendue comme un objet à reconstruire ? Une réflexion sur le voyage, la transmission et la valeur.",
+    "technologies": ["Art", "Object", "Concept"]
+  }
+]

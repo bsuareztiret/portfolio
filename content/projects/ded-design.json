@@ -1,0 +1,79 @@
+
+{
+  "title": "DED Design",
+  "category": "Product design",
+  "role": "Développement",
+  "year": "",
+  "website": "https://www.deddesigns.net/",
+  "introduction": "Développement d'un site vitrine pour un projet de design produit autour de l'univers modulaire.",
+  "modules": [
+    {
+      "type": "intro",
+      "eyebrow": "Product design",
+      "title": "DED Design",
+      "text": "Une vitrine numérique pensée pour présenter des produits avec précision, sobriété et cohérence."
+    },
+    {
+      "type": "hero",
+      "image": "/images/ded/drum_tot_2000.png",
+      "alt": "Rendu de drum de DED Design",
+      "caption": "Une présentation centrée sur le produit.",
+      "layout": "wide"
+    },
+    {
+      "type": "text",
+      "eyebrow": "Le contexte",
+      "title": "Une vision précise.",
+      "text": "DED Design est un projet porté par un architecte, autour de la conception d'instruments et de supports destinés à l'univers modulaire. Avec une gamme de produits encore limitée, le site devait proposer une présentation claire, soignée et capable d'accompagner le développement de l'activité."
+    },
+    {
+      "type": "doubleImage",
+      "layout": "equal",
+      "images": [
+        {
+          "src": "/images/ded/drum_tot.png",
+          "alt": "Support de drum DED Design",
+          "caption": "Drum by DED design."
+        },
+        {
+          "src": "/images/ded/render.png",
+          "alt": "Support modulaire DED Design",
+          "caption": "Support modulaire by DED design."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "L'intention",
+      "title": "Transmettre la rigueur du créateur.",
+      "text": "Le client est arrivé avec son souhait déjà en poche : une interface épurée, rigoureuse et structurée. L'objectif était de respecter cette intention, sans ajouter d'effets ou d'éléments superflus qui auraient détourné l'attention des produits."
+    },
+    {
+      "type": "hero",
+      "image": "/images/ded/detail_drum.png",
+      "alt": "Détail du support de drum",
+      "caption": "Une attention portée aux détails.",
+      "layout": "wide"
+    },
+    {
+      "type": "text",
+      "eyebrow": "Réalisation",
+      "title": "Traduire une vision en interface.",
+      "text": "À partir du brief et de la direction définie par le client, j'ai réalisé l'intégration du site en HTML et CSS. Mon travail a consisté à traduire cette intention en une interface fonctionnelle, en portant une attention particulière aux proportions, aux espacements et à une attention toute particulière sur la mise en page."
+    },
+    {
+      "type": "imageText",
+      "image": "/images/ded/20251109_155442.png",
+      "alt": "Installation de matériel modulaire dans un environnement de studio",
+      "title": "Du produit à son utilisation.",
+      "text": "Une vue en situation permet de replacer les produits dans leur environnement d'utilisation et de mieux comprendre leur fonction.",
+      "imagePosition": "left"
+    },
+    {
+      "type": "text",
+      "eyebrow": "Mon implication",
+      "title": "Développement.",
+      "text": "Intégration HTML et CSS à partir d'un brief et d'une direction visuelle définie par le client."
+    }
+  ]
+}

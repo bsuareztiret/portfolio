@@ -1,0 +1,61 @@
+
+{
+  "title": "Jérémy Bocquet",
+  "category": "Art, sound & culture",
+  "role": "Design + développement",
+  "year": "",
+  "website": "https://www.jeremybocquet.xyz/",
+  "introduction": "Concevoir un espace numérique capable de réunir plusieurs facettes d'un univers artistique : art sonore, musique, expositions et projets collaboratifs.",
+  "modules": [
+    {
+      "type": "intro",
+      "eyebrow": "Portfolio artistique",
+      "title": "Jérémy Bocquet",
+      "text": "Un portfolio pensé comme un espace de découverte, à l'image d'une pratique artistique qui interconnecte plusieurs disciplines."
+    },
+    {
+      "type": "hero",
+      "image": "/images/jeremy/2.jpg",
+      "alt": "Vue d'ensemble de l'exposition Gribouillage exquis",
+      "caption": "Un univers artistique riche et pluriel.",
+      "layout": "wide"
+    },
+    {
+      "type": "text",
+      "eyebrow": "L'univers",
+      "title": "Un univers à plusieurs dimensions.",
+      "text": "Art sonore, musique, expositions et collaborations : le portfolio rassemble des projets aux formes et aux expressions variées. L'enjeu était de leur donner un espace commun, sans gommer leurs différences."
+    },
+    {
+      "type": "doubleImage",
+      "layout": "asymmetric",
+      "images": [
+        {
+          "src": "/images/jeremy/15.jpg",
+          "alt": "Vue de l'exposition Gribouillage exquis",
+          "caption": "Une vue de l'exposition."
+        },
+        {
+          "src": "/images/jeremy/7.jpg",
+          "alt": "Œuvre présentée dans l'exposition",
+          "caption": "Une autre facette de l'univers visuel."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "eyebrow": "Conception",
+      "title": "Donner une forme à cet univers.",
+      "text": "J'ai travaillé sur le design et le développement du site. L'approche repose sur une interface sobre, une navigation lisible et une mise en page qui laisse les projets et leurs contenus occuper le premier plan."
+    },
+    {
+      "type": "contentSystem"
+    },
+    {
+      "type": "text",
+      "eyebrow": "Mon implication",
+      "title": "Du design au développement.",
+      "text": "Un projet qui m'a permis de faire dialoguer réflexion visuelle, organisation des contenus et développement technique. Résultat? Un portfolio cohérent et autonome en accord avec la personnalité de son propriétaire."
+    }
+  ]
+}
