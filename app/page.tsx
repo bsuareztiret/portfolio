@@ -246,16 +246,16 @@ export default function Home() {
             construire quelque chose ensemble.`}
           </p>
 
-          <a href="/about/" className="home-about-link">
+          <Link href="/about/" className="home-about-link">
             Faire connaissance
             <span>↗</span>
-          </a>
+          </Link>
         </div>
       </section>
 
       {/* PLAYGROUND */}
       <section className="container">
-        <a href="/playground/" className="playground-teaser">
+        <Link href="/playground/" className="playground-teaser">
 
           <div className="playground-content">
             <p className="eyebrow">
@@ -282,7 +282,7 @@ export default function Home() {
             +
           </span>
 
-        </a>
+        </Link>
       </section>
 
 
