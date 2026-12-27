@@ -20,7 +20,7 @@ export default function ImageText({
       className={`project-image-text project-image-text--${imagePosition}`}
     >
       <div className="project-image-text-media">
-        <Image loadin="eager" src={image} alt={alt} width={2000} height={2000} />
+        <Image loading="eager" src={image} alt={alt} width={2000} height={2000} />
       </div>
 
       <div className="project-image-text-content">

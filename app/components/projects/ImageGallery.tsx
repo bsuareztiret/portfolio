@@ -20,7 +20,7 @@ export default function ImageGallery({
       <div className="project-gallery-grid">
         {images.map((image, index) => (
           <figure key={`${image.src}-${index}`}>
-            <Image loadin="eager" src={image.src} alt={image.alt} width={2000} height={2000} />
+            <Image loading="eager" src={image.src} alt={image.alt} width={2000} height={2000} />
 
             {image.caption && (
               <figcaption>{image.caption}</figcaption>

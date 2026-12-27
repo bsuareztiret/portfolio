@@ -15,7 +15,7 @@ export default function ProjectHero({
 }: Props) {
   return (
     <figure className={`project-hero project-hero--${layout}`}>
-      <Image loadin="eager" src={image} alt={alt} width={2000} height={2000} />
+      <Image loading="eager" src={image} alt={alt} width={2000} height={2000} />
 
       {caption && (
         <figcaption>{caption}</figcaption>
