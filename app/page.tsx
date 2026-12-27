@@ -1,5 +1,7 @@
 import Image from "next/image";
 import Reveal from "./Reveal";
+import Link from "next/link";
+import { assetPath } from "./lib/paths";
 
 const projects = [
   {
@@ -67,7 +69,7 @@ export default function Home() {
           </span>
 
           <Image
-            src="/BBB.jpg"
+            src="portfolio/BBB.jpg"
             alt="Portrait de Beny"
             width={750}
             height={750}
@@ -134,14 +136,14 @@ export default function Home() {
 
           <div className="projects-grid">
             {projects.map((project) => (
-              <a
+              <Link
                 key={project.number}
                 href={project.href}
                 className={`project-card ${project.style}`}
               >
                 <div className="project-image">
                   <Image
-                    src={project.image}
+                    src={assetPath(project.image)}
                     alt={project.alt}
                     width={1500}
                     height={1500}
@@ -169,7 +171,7 @@ export default function Home() {
                     ↗
                   </span>
                 </div>
-              </a>
+              </Link>
             ))}
           </div>
 

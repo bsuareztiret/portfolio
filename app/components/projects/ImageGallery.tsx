@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { assetPath } from "../../lib/paths";
 
 type Props = {
   title?: string;
@@ -20,7 +21,7 @@ export default function ImageGallery({
       <div className="project-gallery-grid">
         {images.map((image, index) => (
           <figure key={`${image.src}-${index}`}>
-            <Image loading="eager" src={image.src} alt={image.alt} width={2000} height={2000} />
+            <Image loading="eager" src={assetPath(image.src)} alt={image.alt} width={2000} height={2000} />
 
             {image.caption && (
               <figcaption>{image.caption}</figcaption>

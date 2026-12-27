@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { assetPath } from "../../lib/paths";
 
 type Props = {
   image: string;
@@ -15,7 +16,7 @@ export default function ProjectHero({
 }: Props) {
   return (
     <figure className={`project-hero project-hero--${layout}`}>
-      <Image loading="eager" src={image} alt={alt} width={2000} height={2000} />
+      <Image loading="eager" src={assetPath(image)} alt={alt} width={2000} height={2000} />
 
       {caption && (
         <figcaption>{caption}</figcaption>
