@@ -69,7 +69,8 @@ export default function Home() {
           </span>
 
           <Image
-            src="portfolio/BBB.jpg"
+            src={assetPath("/BBB.jpg")}
+            loading="eager"
             alt="Portrait de Beny"
             width={750}
             height={750}
@@ -143,7 +144,7 @@ export default function Home() {
               >
                 <div className="project-image">
                   <Image
-                    src={assetPath(project.image)}
+                    src={project.image}
                     alt={project.alt}
                     width={1500}
                     height={1500}
