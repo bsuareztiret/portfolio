@@ -1,4 +1,5 @@
 
+import Link from "next/link";
 import type { FieldNote } from "./playground-types";
 
 type FieldNotesProps = {
@@ -37,9 +38,9 @@ export default function FieldNotes({ notes }: FieldNotesProps) {
               <h3>{note.title}</h3>
               <p>{note.excerpt}</p>
 
-              <a href={`/playground/notes/${note.slug}/`}>
+              <Link href={`/playground/notes/${note.slug}/`}>
                 Lire la note <span>↗</span>
-              </a>
+              </Link>
             </div>
           </article>
         ))}
