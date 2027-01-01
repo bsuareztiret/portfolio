@@ -43,7 +43,7 @@ export default function SiteHeader() {
 
       <div className="footer-bottom">
         <span>© {2027} BENY.</span>
-        <span>Made with curiosity.</span>
+        <span> Made with curiosity.</span>
         <button
           type="button"
           onClick={handleBackToTop}

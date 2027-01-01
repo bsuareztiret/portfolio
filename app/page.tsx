@@ -58,7 +58,7 @@ export default function Home() {
           </h1>
 
           <p className="hero-intro">
-            {`Salut moi c'est Beny. Ça c'est mon protfolio. Bienvenue.`}
+            {`Salut, moi c'est Beny. Ça, c'est mon portfolio. Bienvenue.`}
           </p>
         </div>
 
@@ -98,10 +98,10 @@ export default function Home() {
 
         <div className="intro-text">
           <p>
-            {`J'aime explorer, apprendre
-            et faire des liens entre des univers qui ne se croisent
-            pas toujours. À choisir je préfère éviter les obstacles.
-            Mais je n'ai pas peur d'être frontale si il le faut.
+            {`
+              J'aime explorer, apprendre et faire des liens entre des univers
+              qui ne se croisent pas toujours. À choisir, je préfère contourner
+              les obstacles. Mais je n'ai pas peur d'aller de front s'il le faut.
             `}
           </p>
 
@@ -197,11 +197,8 @@ export default function Home() {
           </h2>
 
           <p className="approach-copy">
-            {`Être réceptif sur la directions à prendre permet
-              d'être plus juste dans la proposition.`}
-            {/*{`J'aime prendre le temps de comprendre un projet,
-            observer ce qui existe déjà et identifier comment
-            je peux y apporter quelque chose.`}*/}
+            {`Être à l'écoute de la direction à prendre
+              permet de formuler des propositions plus justes.`}
           </p>
         </div>
 
@@ -226,58 +223,7 @@ export default function Home() {
             <span className="method-number">04 ↗</span>
           </Link>
         </div>
-        {/*<div className="approach-list">
-          <div className="approach-item">
-            <span>Écouter</span>
-            <span className="eyebrow">01</span>
-          </div>
-
-          <div className="approach-item">
-            <span>Comprendre</span>
-            <span className="eyebrow">02</span>
-          </div>
-
-          <div className="approach-item">
-            <span>Contribuer</span>
-            <span className="eyebrow">03</span>
-          </div>
-
-          <div className="approach-item">
-            <Link href="/about/" className="home-about-link">
-            <span>Construire</span>
-            <span className="eyebrow">04</span>
-            </Link>
-          </div>*/}
-
-        {/*</div>*/}
       </section>
-
-      {/* ABOUT */}
-
-      {/*<section className="container home-about">
-        <div className="home-about-label">
-          <span>Un peu plus sur moi</span>
-          <span>EN SAVOIR PLUS</span>
-        </div>
-
-        <div className="home-about-content">
-          <h2>
-            Un mélange entre
-            <br />
-            receptivité &
-            <span>expansion.</span>
-          </h2>
-
-          <p>
-            {`Si tu veux en apprendre un peu plus sur ma façon de travailler ça se passe ici.`}
-          </p>
-
-          <Link href="/about/" className="home-about-link">
-            Faire connaissance
-            <span>↗</span>
-          </Link>
-        </div>
-      </section>*/}
 
       {/* PLAYGROUND */}
       <section className="container">
@@ -317,7 +263,7 @@ export default function Home() {
       <section className="contact-section" id="contact">
         <div className="contact-topline">
           <span>{`LET'S TALK`}</span>
-          <span>OPEN TO OPPORTUNITIES</span>
+          <span> OPEN TO OPPORTUNITIES</span>
         </div>
 
         <div className="contact-content">
@@ -325,9 +271,9 @@ export default function Home() {
 
           <h2>
             Good ideas deserve
-            <span>a chance.</span>
+            <span> a chance.</span>
             Good work deserves
-            <span>to be paid.</span>
+            <span> fair pay.</span>
           </h2>
 
           <p className="contact-description">
@@ -346,7 +292,6 @@ export default function Home() {
         </div>
 
         <div className="contact-bottomline">
-          {/*<span>BENY.</span>*/}
           <span>Brussels, Belgium</span>
         </div>
       </section>

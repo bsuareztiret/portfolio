@@ -14,9 +14,11 @@ export default function AboutPage() {
         </h1>
 
         <p className="about-lead">
-          {`Il est parfois plus efficace de contourner un problème.
-            Quand se n'est pas possible, alors la meilleur solution
-            reste la segmentation, plus facile à appréhender.`}
+          {`
+            Il est parfois plus efficace de contourner un problème.
+            Quand ce n'est pas possible, la meilleure solution reste
+            la segmentation : une manière de rendre les choses plus faciles à appréhender.
+          `}
         </p>
       </section>
 
@@ -32,15 +34,19 @@ export default function AboutPage() {
 
           <div className="about-copy">
             <p>
-              {`Rester curieux me permet d'appercevoir un autre de point
-                de vue au détour d'une conversation. C'est parfois dans
-                ces moments là, que l'on trouve des solutions complètement inatendues et créatives.`}
+              {`
+                Rester curieux me permet d'entrevoir d'autres points de vue au
+                détour d'une conversation. C'est parfois dans ces moments-là que
+                l'on trouve des solutions complètement inattendues et créatives.
+              `}
             </p>
 
             <p>
-              {`Cette ouverture d'esprit m'a souvent permis de mieux m'intégrer
-                au sein d'une équipe. Faire le pont entre des vérités qui s'opposent,
-                est pour moi une des expérience les plus enrichissante qui soit.`}
+              {`
+                Cette ouverture d'esprit m'a souvent permis de mieux m'intégrer
+                au sein d'une équipe. Faire le pont entre des vérités qui s'opposent
+                est, pour moi, l'une des expériences les plus enrichissantes qui soient.
+              `}
             </p>
           </div>
         </div>
@@ -73,12 +79,11 @@ export default function AboutPage() {
             <div>
               <h3>Écouter<span className="title-dot">.</span></h3>
               <p>
-                {`Dans un monde avec tant de possible il est important pour moi
-                  de me baigner dans les idées. D'observer l'environnement qui fera
-                  grandire le projet.`}
-                {/*Prendre le temps de comprendre la demande, le contexte
-                et les personnes avec qui je travaille. Chaque projet
-                commence par une rencontre et une bonne dose de curiosité.*/}
+                {`
+                  Dans un monde où les possibilités sont nombreuses, il est
+                  important pour moi de m'immerger dans les idées et d'observer
+                  l'environnement dans lequel le projet va grandir.
+                `}
               </p>
             </div>
           </article>
@@ -88,13 +93,11 @@ export default function AboutPage() {
             <div>
               <h3>Comprendre<span className="title-dot">.</span></h3>
               <p>
-                {`Intégrer les objectifs, les contraites, les désirs et
-                  les besoins. Il coule alors de source de rendre le projet
-                  le plus juste et le plus pérenne qui soit.`}
-                {/*{`Observer ce qui existe déjà, identifier les forces,
-                les besoins et les contraintes. J'aime comprendre
-                comment les choses fonctionnent avant de chercher
-                à les faire évoluer.`}*/}
+                {`
+                  Intégrer les objectifs, les contraintes, les désirs et
+                  les besoins. C'est ainsi que l'on peut donner au
+                  projet une direction juste et pérenne.
+                `}
               </p>
             </div>
           </article>
@@ -104,12 +107,11 @@ export default function AboutPage() {
             <div>
               <h3>Contribuer<span className="title-dot">.</span></h3>
               <p>
-                {`Après la receptivité, il est temps de proposer. De voir où
-                  l'on peut se recontrer. De trouveau le terreau commun qui
-                  nous permettra de grandir ensemble.`}
-                {/*{`Mettre mes compétences au service du projet, mais aussi
-                  partager mes idées. J'aime pouvoir proposer, poser
-                  des questions et apporter un regard différent.`}*/}
+                {`
+                  Après l'écoute vient le temps de proposer. De voir
+                  où nos idées peuvent se rencontrer. De trouver le
+                  terreau commun qui nous permettra de grandir ensemble.
+                `}
               </p>
             </div>
           </article>
@@ -119,13 +121,11 @@ export default function AboutPage() {
             <div>
               <h3>Construire<span className="title-dot">.</span></h3>
               <p>
-                {`C'est le temps de faire naître cette idée.
-                  Avec ce qui est possible aujourd'hui et
-                  pourquoi planifier ce qui sera possible demain.`}
-                {/*{`Passer des idées à quelque chose de concret. Avancer
-                  ensemble, chercher des solutions, apprendre en chemin
-                  et ne pas avoir peur de reconnaître ce qu'il reste
-                  à découvrir.`}*/}
+                {`
+                  C'est le moment de donner vie à cette idée. Avec ce
+                  qui est possible aujourd'hui, tout en imaginant et
+                  en planifiant ce qui le sera demain
+                `}
               </p>
             </div>
           </article>
@@ -145,7 +145,7 @@ export default function AboutPage() {
           </p>
 
           <p>
-            {`J'ai ensuite rejoint l'École 19 pour découvrir
+            {`J'ai ensuite rejoint 42 Belgium pour découvrir
             le développement informatique. J'y ai appris
             à coder, mais aussi à chercher par moi-même,
             à expérimenter et à aborder les problèmes
