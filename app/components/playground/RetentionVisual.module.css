@@ -1,0 +1,122 @@
+
+.visual {
+  --visual-light: var(--color-paper-light);
+  --visual-dark: var(--color-ink);
+
+  position: relative;
+  width: min(100%, 360px);
+  aspect-ratio: 1;
+  margin: 0 auto;
+  overflow: visible;
+  background: transparent;
+  isolation: isolate;
+}
+
+.layerStack {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.layer {
+  position: absolute;
+  inset: 20%;
+  aspect-ratio: 1;
+  transform-origin: 50% 50%;
+  border: 1px solid rgba(23, 45, 37, 0.12);
+  background: var(--layer-color);
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+/* Palette BENY : du vert profond au crème */
+
+.tone1 {
+  --layer-color: #172D25;
+  z-index: 1;
+}
+
+.tone2 {
+  --layer-color: #52635A;
+  z-index: 2;
+}
+
+.tone3 {
+  --layer-color: #849587;
+  z-index: 3;
+}
+
+.tone4 {
+  --layer-color: #AAB6A0;
+  z-index: 4;
+}
+
+.tone5 {
+  --layer-color: #DED5C5;
+  z-index: 5;
+}
+
+.tone6 {
+  --layer-color: #F4F0E7;
+  z-index: 6;
+}
+
+/* RETENTION */
+
+/* Première paire : rencontre toutes les 30 secondes */
+
+.retention .tone1 {
+  animation: turn-clockwise 120s linear infinite;
+}
+
+.retention .tone6 {
+  animation: turn-counter 120s linear infinite;
+}
+
+/* Deuxième paire : rencontre toutes les 60 secondes */
+
+.retention .tone2 {
+  animation: turn-clockwise 360s linear infinite;
+}
+
+.retention .tone5 {
+  animation: turn-counter 360s linear infinite;
+}
+
+/* Troisième paire : rencontre toutes les 90 secondes */
+
+.retention .tone3 {
+  animation: turn-clockwise 720s linear infinite;
+}
+
+.retention .tone4 {
+  animation: turn-counter 720s linear infinite;
+}
+
+@keyframes turn-clockwise {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes turn-counter {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .layer {
+    animation: none !important;
+    transform: none !important;
+  }
+}

@@ -11,13 +11,12 @@ export default function FieldNotes({ notes }: FieldNotesProps) {
     <section className="field-notes">
       <div className="field-notes-heading">
         <div>
-          <p className="eyebrow">Open notebook</p>
-          <h2>Field notes<span>.</span></h2>
+          <p className="eyebrow">Petit carnet ouvert</p>
+          <h2>Notes de terrain<span className="title-dot">{`.`}</span></h2>
         </div>
 
         <p>
-          {`Des idées, des découvertes, des questions et des choses
-          que j'ai envie de creuser. Rien de très académique,
+          {`Rien de très académique,
           juste des traces de ce qui attire mon attention.`}
         </p>
       </div>
@@ -46,9 +45,9 @@ export default function FieldNotes({ notes }: FieldNotesProps) {
         ))}
       </div>
 
-      <p className="field-notes-outro">
+      {/*<p className="field-notes-outro">
         Still curious. Still figuring things out.
-      </p>
+      </p>*/}
     </section>
   );
 }

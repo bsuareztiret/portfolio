@@ -142,6 +142,58 @@ button {
   color: var(--color-accent);
 }
 
+.title-dot {
+  display: inline !important;
+  color: var(--color-accent);
+  white-space: nowrap;
+}
+
+.method-links {
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 0;
+  border-top: var(--border-soft);
+}
+
+.method-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.2rem 0;
+  color: var(--color-ink);
+  text-decoration: none;
+  border-bottom: var(--border-soft);
+  transition: color .2s ease, padding .2s ease;
+}
+
+.method-link:hover {
+  color: var(--color-accent);
+  padding-left: .35rem;
+}
+
+.method-number {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--color-ink-soft);
+  transition: color .2s ease;
+}
+
+.method-link:hover .method-number {
+  color: var(--color-accent);
+}
+
+@media (max-width: 600px) {
+  .method-links {
+    grid-template-columns: 1fr;
+  }
+
+  .method-link:nth-child(n) {
+    margin-left: 0;
+    margin-right: 0;
+  }
+}
+
 /* ----------------------------------
    04. HEADER
 ---------------------------------- */
@@ -3085,6 +3137,238 @@ padding-top: .2rem;
 
 @media(prefers-reduced-motion: reduce) {
   .not-found-symbols .plus {
+    animation: none;
+  }
+}
+
+
+/* ========================================
+  21. PAGE PLAYRGOUND EXPERIMENT
+======================================== */
+
+.experiment-page {
+  padding: 2rem var(--page-gutter) 5rem;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.experiment-topline,
+.experiment-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+.back-link,
+.experiment-footer a {
+  color: var(--color-ink-soft);
+  text-decoration: none;
+}
+
+.back-link:hover,
+.experiment-footer a:hover {
+  color: var(--color-accent);
+}
+
+.experiment-hero {
+  padding: clamp(5rem, 12vw, 11rem) 0 5rem;
+  max-width: 900px;
+}
+
+.experiment-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 9vw, 8rem);
+  line-height: .95;
+  letter-spacing: -.055em;
+  font-weight: 400;
+  margin: 1.5rem 0;
+  color: var(--color-ink);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  letter-spacing: .12em;
+  color: var(--color-ink-soft);
+}
+
+.experiment-subtitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3vw, 2.2rem);
+  font-style: italic;
+  color: var(--color-ink-soft);
+  margin-bottom: 2.5rem;
+}
+
+.experiment-launch {
+  display: inline-flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem 1.4rem;
+  border-radius: 100px;
+  background: var(--color-ink);
+  color: var(--color-paper-light);
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.experiment-launch:hover {
+  background: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+.experiment-visual {
+  background: var(--color-paper-light);
+  border: var(--border-soft);
+  border-radius: var(--radius-large);
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  overflow: hidden;
+}
+
+.breathing-art {
+  width: min(60vw, 320px);
+  aspect-ratio: 1;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.breathing-shape {
+  position: absolute;
+  width: 65%;
+  height: 65%;
+  border: 1px solid var(--color-ink);
+  transform: rotate(45deg);
+  animation: breathing-turn 18s linear infinite;
+}
+
+.shape-two {
+  width: 48%;
+  height: 48%;
+  animation-direction: reverse;
+  animation-duration: 13s;
+  opacity: .65;
+}
+
+.shape-three {
+  width: 30%;
+  height: 30%;
+  animation-duration: 9s;
+  opacity: .4;
+}
+
+.breathing-center {
+  width: 12%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--color-accent);
+  animation: breathing-pulse 4s ease-in-out infinite alternate;
+}
+
+@keyframes breathing-turn {
+  to { transform: rotate(405deg); }
+}
+
+@keyframes breathing-pulse {
+  from { transform: scale(.7); }
+  to { transform: scale(1.5); }
+}
+
+.experiment-visual > p {
+  font-family: var(--font-mono);
+  font-size: .7rem;
+  letter-spacing: .12em;
+  color: var(--color-ink-soft);
+}
+
+.experiment-content {
+  padding: clamp(5rem, 10vw, 9rem) 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+}
+
+.experiment-lead {
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3vw, 2.6rem);
+  line-height: 1.3;
+  color: var(--color-ink);
+  margin-top: 1.5rem;
+}
+
+.experiment-details {
+  display: grid;
+  gap: 3rem;
+}
+
+.experiment-details p {
+  color: var(--color-ink-soft);
+  line-height: 1.8;
+  margin-top: 1rem;
+  max-width: 560px;
+}
+
+.experiment-bottom {
+  padding: 2rem 0 4rem;
+  border-top: var(--border-soft);
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 2rem;
+}
+
+.experiment-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-top: 1rem;
+}
+
+.experiment-tags span {
+  border: var(--border-soft);
+  border-radius: 100px;
+  padding: .5rem .85rem;
+  font-size: .8rem;
+}
+
+.experiment-footer {
+  padding-top: 1.5rem;
+  border-top: var(--border-soft);
+}
+
+@media (max-width: 700px) {
+  .experiment-content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .experiment-visual {
+    min-height: 350px;
+  }
+
+  .experiment-bottom {
+    align-items: start;
+    flex-direction: column;
+  }
+
+  .experiment-topline span {
+    text-align: right;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .breathing-shape,
+  .breathing-center {
     animation: none;
   }
 }

@@ -14,11 +14,12 @@ export default function PlaygroundPage() {
   return (
     <main className="playground-page">
       <section className="playground-page-hero">
-        <p className="eyebrow">BENY. / PLAYGROUND</p>
+        <p className="eyebrow">/ PLAYGROUND</p>
 
         <h1>
-          A space for
-          <span>{`what's next.`}</span>
+          Un espace de
+          <br />
+          {`recherche`}<span className="title-dot">{`.`}</span>
         </h1>
 
         <p className="playground-page-intro">
@@ -28,21 +29,21 @@ export default function PlaygroundPage() {
         </p>
 
         <span className="playground-page-note">
-          EXPLORE · EXPERIMENT · REPEAT
+          EXPLORE · EXPERIMENTE · RÉPÈTE
         </span>
       </section>
 
       <section className="playground-experiments">
         <div className="playground-section-heading">
           <div>
-            <p className="eyebrow">THE WORKBENCH</p>
-            <h2>Things in progress.</h2>
+            <p className="eyebrow">MON ÉTABLI</p>
+            <h2>En progressions<span className="title-dot">{`.`}</span></h2>
           </div>
-
           <p>
             {`Pas forcément des projets finis.
-            Juste des choses qui méritent d'être explorées.`}
+            Des petites aventures.`}
           </p>
+
         </div>
 
         <PlaygroundRenderer experiments={experiments} />
@@ -50,10 +51,10 @@ export default function PlaygroundPage() {
       </section>
 
       <section className="playground-closing">
-        <p className="eyebrow">AND THE NEXT THING?</p>
+        <p className="eyebrow">{`C'EST QUOI LA SUITE?`}</p>
         <h2>
-          {`There's always`}
-          <span>something to explore.</span>
+          {`Il y a toujours `}
+          {`quelque chose à explorer`}<span className="title-dot">{`.`}</span>
         </h2>
       </section>
     </main>

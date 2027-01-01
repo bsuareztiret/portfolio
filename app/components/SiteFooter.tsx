@@ -18,7 +18,7 @@ export default function SiteHeader() {
         </Link>
 
         <p>
-          Curieux par nature.
+           Un esprit curieux.
           <br />
           Prêt à construire.
         </p>

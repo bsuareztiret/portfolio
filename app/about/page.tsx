@@ -4,17 +4,19 @@ export default function AboutPage() {
   return (
     <main className="about-page">
 
-      <section className="about-hero">
-        <p className="eyebrow">A little about me</p>
+      <section className="about-hero" id="01">
+        <p className="eyebrow">/ ABOUT</p>
 
         <h1>
-          Curieux par nature.
-          <span>En mouvement par envie.</span>
+          Un esprit curieux<span className="title-dot">{`.`}</span>
+          <br />
+          La stabilité en mouvement<span className="title-dot">{`.`}</span>
         </h1>
 
         <p className="about-lead">
-          {`J'aime explorer, apprendre et faire des liens
-          entre des univers qui ne se croisent pas toujours.`}
+          {`Il est parfois plus efficace de contourner un problème.
+            Quand se n'est pas possible, alors la meilleur solution
+            reste la segmentation, plus facile à appréhender.`}
         </p>
       </section>
 
@@ -23,28 +25,28 @@ export default function AboutPage() {
 
         <div className="about-introduction-content">
           <h2>
-            Je ne prétends pas tout savoir.
-            <span>{`Et c'est très bien comme ça.`}</span>
+            Je ne prétends pas tout savoir<span className="title-dot">{`.`}</span>
+            <br />
+            {`Et c'est très bien comme ça`}<span className="title-dot">{`.`}</span>
           </h2>
 
           <div className="about-copy">
             <p>
-              {`Je suis curieux de nature. J'aime explorer,
-              apprendre et faire des liens entre des univers
-              qui ne se croisent pas toujours.`}
+              {`Rester curieux me permet d'appercevoir un autre de point
+                de vue au détour d'une conversation. C'est parfois dans
+                ces moments là, que l'on trouve des solutions complètement inatendues et créatives.`}
             </p>
 
             <p>
-              {`Je ne prétends pas tout savoir, mais j'aime
-              chercher, comprendre et trouver ma place dans
-              une équipe. Ce qui me motive, c'est de
-              construire quelque chose ensemble.`}
+              {`Cette ouverture d'esprit m'a souvent permis de mieux m'intégrer
+                au sein d'une équipe. Faire le pont entre des vérités qui s'opposent,
+                est pour moi une des expérience les plus enrichissante qui soit.`}
             </p>
           </div>
         </div>
       </section>
 
-      <section className="about-philosophy">
+      <section className="about-philosophy" id="philosophy">
         <p className="eyebrow">My philosophy</p>
 
         <h2>
@@ -54,27 +56,29 @@ export default function AboutPage() {
         </h2>
 
         <p>
-          {`Celui qui croit savoir n'apprend plus.
-            Alors gardons l'esprit ouvert.`}
+          {`Apprendre consolide. Explorer découvre. Transmettre fait les deux.`}
         </p>
       </section>
 
-      <section className="about-method">
+      <section className="about-method" id="travailler">
         <p className="section-index">02 — MA MANIÈRE DE TRAVAILLER</p>
 
         <h2>
-          Je préfère comprendre avant de vouloir apporter des réponses.
+          Je préfère comprendre avant de vouloir apporter des réponses<span className="title-dot">.</span>
         </h2>
 
         <div className="method-list">
           <article>
             <span>01</span>
             <div>
-              <h3>Écouter.</h3>
+              <h3>Écouter<span className="title-dot">.</span></h3>
               <p>
-                Prendre le temps de comprendre la demande, le contexte
+                {`Dans un monde avec tant de possible il est important pour moi
+                  de me baigner dans les idées. D'observer l'environnement qui fera
+                  grandire le projet.`}
+                {/*Prendre le temps de comprendre la demande, le contexte
                 et les personnes avec qui je travaille. Chaque projet
-                commence par une rencontre et une bonne dose de curiosité.
+                commence par une rencontre et une bonne dose de curiosité.*/}
               </p>
             </div>
           </article>
@@ -82,12 +86,15 @@ export default function AboutPage() {
           <article>
             <span>02</span>
             <div>
-              <h3>Comprendre.</h3>
+              <h3>Comprendre<span className="title-dot">.</span></h3>
               <p>
-                {`Observer ce qui existe déjà, identifier les forces,
+                {`Intégrer les objectifs, les contraites, les désirs et
+                  les besoins. Il coule alors de source de rendre le projet
+                  le plus juste et le plus pérenne qui soit.`}
+                {/*{`Observer ce qui existe déjà, identifier les forces,
                 les besoins et les contraintes. J'aime comprendre
                 comment les choses fonctionnent avant de chercher
-                à les faire évoluer.`}
+                à les faire évoluer.`}*/}
               </p>
             </div>
           </article>
@@ -95,11 +102,14 @@ export default function AboutPage() {
           <article>
             <span>03</span>
             <div>
-              <h3>Contribuer.</h3>
+              <h3>Contribuer<span className="title-dot">.</span></h3>
               <p>
-                {`Mettre mes compétences au service du projet, mais aussi
+                {`Après la receptivité, il est temps de proposer. De voir où
+                  l'on peut se recontrer. De trouveau le terreau commun qui
+                  nous permettra de grandir ensemble.`}
+                {/*{`Mettre mes compétences au service du projet, mais aussi
                   partager mes idées. J'aime pouvoir proposer, poser
-                  des questions et apporter un regard différent.`}
+                  des questions et apporter un regard différent.`}*/}
               </p>
             </div>
           </article>
@@ -107,28 +117,31 @@ export default function AboutPage() {
           <article>
             <span>04</span>
             <div>
-              <h3>Construire.</h3>
+              <h3>Construire<span className="title-dot">.</span></h3>
               <p>
-                {`Passer des idées à quelque chose de concret. Avancer
+                {`C'est le temps de faire naître cette idée.
+                  Avec ce qui est possible aujourd'hui et
+                  pourquoi planifier ce qui sera possible demain.`}
+                {/*{`Passer des idées à quelque chose de concret. Avancer
                   ensemble, chercher des solutions, apprendre en chemin
                   et ne pas avoir peur de reconnaître ce qu'il reste
-                  à découvrir.`}
+                  à découvrir.`}*/}
               </p>
             </div>
           </article>
         </div>
       </section>
 
-      <section className="about-background">
+      <section className="about-background" id="parcours">
         <p className="section-index">03 — MON PARCOURS</p>
 
-        <h2>Des chemins qui finissent par se croiser.</h2>
+        <h2>Des routes qui finissent par se croiser<span className="title-dot">.</span></h2>
 
         <div className="about-copy">
           <p>
             {`Mon parcours a commencé par un bachelier en
             publicité, où j'ai développé mon intérêt pour
-            la communication, les idées et le langage visuel.`}
+            la communication et le langage visuel.`}
           </p>
 
           <p>
@@ -151,15 +164,15 @@ export default function AboutPage() {
         <p className="eyebrow">{`What's next?`}</p>
 
         <h2>
-          Libre dans mon parcours.
-          <span>Engagé dans mes projets.</span>
+          Liberté dans le parcours.
+          <span>Engagé dans les projets.</span>
         </h2>
 
         <p>
           {`Je ne cherche pas forcément à suivre une ligne
-        toute tracée. Je préfère rester curieux, rencontrer
+        toute tracée. Je préfère être curieux, rencontrer
         de nouvelles personnes et m'investir dans des
-        projets qui ont du sens.`}
+        projets qui font du sens.`}
         </p>
 
         <Link href="/#contact" className="text-link">

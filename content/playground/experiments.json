@@ -1,14 +1,15 @@
 [
   {
     "slug": "breathing-session",
+    "href": "/playground/experiment/breathing-session",
     "title": "Breathing Session",
     "description": "Une expérience interactive autour du souffle, du rythme et de la respiration.",
     "category": "Creative development",
-    "status": "in-progress",
+    "status": "completed",
     "featured": true,
     "date": "Décembre 2026",
     "updatedAt": "Dernière exploration : animation et rythme respiratoire.",
-    "note": "Je voulais créer un petit outil que je pourrais utiliser moi-même. Quelque chose de simple, calme et agréable, sans devoir ouvrir une application compliquée.",
+    "note": "Je voulais créer un petit outil que je pourrais utiliser moi-même. Quelque chose de simple, fonctionnelle, qui permettent à tous le monde de se faire du bien.",
     "technologies": ["React", "TypeScript", "CSS", "JSON"]
   },
   {

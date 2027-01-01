@@ -46,20 +46,19 @@ export default function Home() {
       <section className="container hero">
         <div className="hero-copy">
           <p className="eyebrow hero-kicker">
-            Créativité · Technologie · Curiosité
+            Créativité · Technologie · Connecté
           </p>
 
           <h1 className="display-title hero-title">
-            Curieux
+            Un esprit
             <br />
-            par nature.
+            curieux<span className="title-dot">.</span>
             <br />
-            <em>Prêt à construire.</em>
+            Prêt à construire<span className="title-dot">.</span>
           </h1>
 
           <p className="hero-intro">
-            {`J'aime explorer les idées, comprendre les choses et
-              transformer les intuitions en projets concrets.`}
+            {`Salut moi c'est Beny. Ça c'est mon protfolio. Bienvenue.`}
           </p>
         </div>
 
@@ -93,15 +92,17 @@ export default function Home() {
             <br />
             avant de
             <br />
-            construire.
+            construire<span className="title-dot">.</span>
           </h2>
         </div>
 
         <div className="intro-text">
           <p>
-            {`Je suis curieux de nature. J'aime explorer, apprendre
+            {`J'aime explorer, apprendre
             et faire des liens entre des univers qui ne se croisent
-            pas toujours.`}
+            pas toujours. À choisir je préfère éviter les obstacles.
+            Mais je n'ai pas peur d'être frontale si il le faut.
+            `}
           </p>
 
           <p>
@@ -131,7 +132,7 @@ export default function Home() {
 
             <p className="projects-description">
               Des univers différents, des intentions singulières
-              et une même envie : donner forme aux idées.
+              et une même envie : concrétiser une direction.
             </p>
           </div>
 
@@ -186,23 +187,46 @@ export default function Home() {
           <p className="eyebrow">03 — Ma façon de travailler</p>
 
           <h2 className="display-title approach-title">
-            Écouter.
+            Écouter<span className="accent">.</span>
             <br />
-            Comprendre.
+            Comprendre<span className="accent">.</span>
             <br />
-            Contribuer.
+            Contribuer<span className="accent">.</span>
             <br />
-            Construire.
+            Construire<span className="accent">.</span>
           </h2>
 
           <p className="approach-copy">
-            {`J'aime prendre le temps de comprendre un projet,
+            {`Être réceptif sur la directions à prendre permet
+              d'être plus juste dans la proposition.`}
+            {/*{`J'aime prendre le temps de comprendre un projet,
             observer ce qui existe déjà et identifier comment
-            je peux y apporter quelque chose.`}
+            je peux y apporter quelque chose.`}*/}
           </p>
         </div>
 
-        <div className="approach-list">
+        <div className="approach-list method-links">
+          <Link href="/about/#01" className="approach-item method-link">
+            <h3>À PROPOS</h3>
+            <span className="method-number">01 ↗</span>
+          </Link>
+
+          <Link href="/about/#philosophy" className="method-link">
+            <h3>UNE PENSÉE</h3>
+            <span className="method-number">02 ↗</span>
+          </Link>
+
+          <Link href="/about/#travailler" className="method-link">
+            <h3>LE TRAVAIL</h3>
+            <span className="method-number">03 ↗</span>
+          </Link>
+
+          <Link href="/about/#parcours" className="method-link">
+            <h3>MON PARCOURS</h3>
+            <span className="method-number">04 ↗</span>
+          </Link>
+        </div>
+        {/*<div className="approach-list">
           <div className="approach-item">
             <span>Écouter</span>
             <span className="eyebrow">01</span>
@@ -219,15 +243,18 @@ export default function Home() {
           </div>
 
           <div className="approach-item">
+            <Link href="/about/" className="home-about-link">
             <span>Construire</span>
             <span className="eyebrow">04</span>
-          </div>
-        </div>
+            </Link>
+          </div>*/}
+
+        {/*</div>*/}
       </section>
 
       {/* ABOUT */}
 
-      <section className="container home-about">
+      {/*<section className="container home-about">
         <div className="home-about-label">
           <span>Un peu plus sur moi</span>
           <span>EN SAVOIR PLUS</span>
@@ -235,15 +262,14 @@ export default function Home() {
 
         <div className="home-about-content">
           <h2>
-            Derrière chaque projet,
-            <span>une façon de voir les choses.</span>
+            Un mélange entre
+            <br />
+            receptivité &
+            <span>expansion.</span>
           </h2>
 
           <p>
-            {`Curieux de nature, j'aime apprendre, explorer et faire
-            des liens entre des univers différents. Ce qui me motive
-            avant tout, c'est de comprendre, de partager et de
-            construire quelque chose ensemble.`}
+            {`Si tu veux en apprendre un peu plus sur ma façon de travailler ça se passe ici.`}
           </p>
 
           <Link href="/about/" className="home-about-link">
@@ -251,7 +277,7 @@ export default function Home() {
             <span>↗</span>
           </Link>
         </div>
-      </section>
+      </section>*/}
 
       {/* PLAYGROUND */}
       <section className="container">
@@ -259,7 +285,7 @@ export default function Home() {
 
           <div className="playground-content">
             <p className="eyebrow">
-              {`04 — A space for what's next`}
+              {`04 – C'EST QUOI LA SUITE?`}
             </p>
 
             <h2 className="display-title">
